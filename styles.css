@@ -1,0 +1,115 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.slides {
+  display: flex;
+  transition: 0.5s;
+}
+
+.slide {
+  min-width: 100%;
+}
+
+.slide img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+/* NAV BUTTON */
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #1e4e8c;
+  color: white;
+  border: none;
+  font-size: 20px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.prev {
+  left: 20px;
+}
+.next {
+  right: 20px;
+}
+
+/* DOTS */
+.dots {
+  text-align: center;
+  padding: 15px;
+  background: #f4f4f4;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background: #bbb;
+  border-radius: 50%;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #1e4e8c;
+}
+
+/* COUNTDOWN  */
+.countdown-box {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  padding: 30px 40px;
+  border-radius: 10px;
+  color: white;
+  display: flex;
+  gap: 25px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  justify-content: center;
+}
+
+.time {
+  text-align: center;
+}
+
+.number {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.label {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* Tampilan saat countdown habis */
+.finished {
+  background: #2ecc71;
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+  font-size: 28px;
+  text-align: center;
+}

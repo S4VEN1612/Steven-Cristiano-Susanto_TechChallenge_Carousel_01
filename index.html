@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Simple Carousel</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="carousel">
+        <div class="slides">
+          <div class="slide">
+            <img src="assets/detailphoto1.png" />
+          </div>
+          <div class="slide">
+            <img src="assets/Rectangle 2225-4.jpg" />
+          </div>
+          <div class="slide">
+            <img src="assets/detailphoto1.png" />
+          </div>
+          <div class="slide">
+            <img src="assets/Rectangle 2225-4.jpg" />
+          </div>
+        </div>
+
+        <button class="nav prev">&#10094;</button>
+        <button class="nav next">&#10095;</button>
+
+        <div class="dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+          <span class="dot" data-index="3"></span>
+        </div>
+      </div>
+
+      <!-- COUNTDOWN -->
+      <div id="content">
+        <div class="countdown-box">
+          <div class="time">
+            <div class="number" id="days">0</div>
+            <div class="label">DAYS</div>
+          </div>
+          <div class="time">
+            <div class="number" id="hours">0</div>
+            <div class="label">HOURS</div>
+          </div>
+          <div class="time">
+            <div class="number" id="minutes">0</div>
+            <div class="label">MINUTES</div>
+          </div>
+          <div class="time">
+            <div class="number" id="seconds">0</div>
+            <div class="label">SECONDS</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
